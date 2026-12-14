@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.35.1](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.35.0...v2.35.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **certificate:** verify the chain and host name before accepting an allowlisted authority ([#3357](https://github.com/IsmaelMartinez/teams-for-linux/issues/3357)) ([83c50dc](https://github.com/IsmaelMartinez/teams-for-linux/commit/83c50dc7e5a8d9a7733c490835c751d3a6d3eefa))
+* **security:** open untrusted in-app links outside the Teams session ([#3356](https://github.com/IsmaelMartinez/teams-for-linux/issues/3356)) ([9c3351c](https://github.com/IsmaelMartinez/teams-for-linux/commit/9c3351c2c0e57bb0696a6fdd2d60b67f9067a826))
+* **security:** run every module the preload loads in strict mode ([#3355](https://github.com/IsmaelMartinez/teams-for-linux/issues/3355)) ([4f7ed59](https://github.com/IsmaelMartinez/teams-for-linux/commit/4f7ed592dd6e871350c81866d9eafe30b758c7de))
+
+
+### Maintenance
+
+* **deps:** bump the minor-and-patch group with 3 updates ([#3354](https://github.com/IsmaelMartinez/teams-for-linux/issues/3354)) ([b1aa1d3](https://github.com/IsmaelMartinez/teams-for-linux/commit/b1aa1d3e3c4fedf82bbb3ba4f57054c0b60790a3))
+
 ## [2.35.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.34.0...v2.35.0) (2026-12-11)
 
 
